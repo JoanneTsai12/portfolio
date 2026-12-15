@@ -852,3 +852,6 @@ body.ready .hero .copy>*:nth-child(5){transition-delay:.4s}
 .vgrid.bn .vt .cp span,.vgrid.c1 .vt .cp span{font-size:13px}
 @media(max-width:600px){.vgrid.bn{grid-template-columns:minmax(0,1fr)}}
 .vgrid.bn .vt .cp span,.vgrid.c1 .vt .cp span{white-space:normal;text-align:right}
+.chs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.chs .fig.scr{border-radius:clamp(14px,1.8vw,24px);overflow:hidden;background:#040e2a}
+@media(max-width:600px){.chs{grid-template-columns:repeat(2,minmax(0,1fr))}}
