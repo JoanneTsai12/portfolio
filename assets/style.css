@@ -855,3 +855,7 @@ body.ready .hero .copy>*:nth-child(5){transition-delay:.4s}
 .chs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
 .chs .fig.scr{border-radius:clamp(14px,1.8vw,24px);overflow:hidden;background:#040e2a}
 @media(max-width:600px){.chs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* home works: shorter 2-up cards */
+#homeWorks .card:nth-child(-n+2) .media{aspect-ratio:2/1}
+#homeWorks .card:nth-child(-n+2) .body{padding:clamp(20px,2vw,26px);gap:10px}
+#homeWorks .card:nth-child(-n+2) h3{font-size:clamp(22px,2vw,28px)}
