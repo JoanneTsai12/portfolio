@@ -826,3 +826,29 @@ body.ready .hero .copy>*:nth-child(5){transition-delay:.4s}
 .scrollfig.s{max-height:min(70vh,620px)}
 .scrollfig .fig{border:0;border-radius:0;margin:0}
 .scrollfig .fig img{display:block;width:100%;height:auto}
+/* about: core strengths */
+.rz-str{padding-block:clamp(56px,7vw,96px) clamp(8px,2vw,24px);border-bottom:1px solid var(--line)}
+.rz-strh{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px clamp(32px,5vw,80px);align-items:end;margin-bottom:clamp(28px,3.4vw,44px)}
+.rz-strh h2{font-weight:300;font-size:clamp(36px,4vw,60px);letter-spacing:-.02em;color:#3d3227;margin-top:14px}
+.rz-strh h2 i{font-style:italic}
+.rz-sum{margin:0;font-size:16px;line-height:1.95;color:var(--ink2)}
+.rz-sum b{font-weight:500;color:#3d3227;background:linear-gradient(transparent 62%,#efe2cf 0)}
+.rz-sts{list-style:none;margin:0 0 clamp(40px,5vw,72px);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rz-st{position:relative;padding:24px 24px 26px;border:1px solid var(--line);border-radius:16px;background:var(--surface);transition:transform .5s var(--ease),box-shadow .5s,border-color .5s}
+.rz-st:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d9cbb6}
+.rz-st .n{font:500 12px var(--sans);letter-spacing:.12em;color:#a88d6c}
+.rz-st h4{margin:12px 0 10px;font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.35;color:#3d3227}
+.rz-st h4 small{display:block;margin-top:4px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.rz-st p{margin:0;font-size:14px;line-height:1.85;color:var(--ink2)}
+.rz-st p strong{font-weight:600;color:#8b5e34}
+.rz-st:last-child{grid-column:span 3}
+.rz-st:last-child p{max-width:58em}
+@media (max-width:1000px){.rz-strh{grid-template-columns:1fr}.rz-sts{grid-template-columns:1fr 1fr}.rz-st:last-child{grid-column:span 2}}
+@media (max-width:600px){.rz-sts{grid-template-columns:1fr}.rz-st:last-child{grid-column:auto}}
+.rz-st p strong{white-space:nowrap}
+/* Banner series */
+.vgrid.c1{grid-template-columns:minmax(0,1fr);margin-bottom:clamp(14px,1.6vw,24px)}
+.vgrid.bn .vt .im,.vgrid.c1 .vt .im{border-radius:12px}
+.vgrid.bn .vt .cp span,.vgrid.c1 .vt .cp span{font-size:13px}
+@media(max-width:600px){.vgrid.bn{grid-template-columns:minmax(0,1fr)}}
+.vgrid.bn .vt .cp span,.vgrid.c1 .vt .cp span{white-space:normal;text-align:right}
