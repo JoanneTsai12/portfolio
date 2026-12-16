@@ -862,3 +862,8 @@ body.ready .hero .copy>*:nth-child(5){transition-delay:.4s}
 #cards .card:nth-child(-n+2) .media{aspect-ratio:2/1}
 #cards .card:nth-child(-n+2) .body{padding:clamp(20px,2vw,26px);gap:10px}
 #cards .card:nth-child(-n+2) h3{font-size:clamp(22px,2vw,28px)}
+/* visual: poster + vertical video, equal heights */
+.vgrid.pv{grid-template-columns:minmax(0,1415fr) minmax(0,1125fr)}
+.vt.vid{cursor:default}
+.vt.vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#1b3a4b}
+.vt.vid:hover img{transform:none}
