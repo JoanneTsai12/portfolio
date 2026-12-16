@@ -8,7 +8,7 @@
   --ink2:#3a3a38;
   --mute:#6e6d69;
   --line:#e6e4df;
-  --serif:"Newsreader","Noto Serif TC",Georgia,serif;
+  --serif:"Gloock","Noto Serif TC",Georgia,serif;
   --sans:"Inter","Noto Sans TC",system-ui,sans-serif;
   --ease:cubic-bezier(.2,.7,.1,1);
   --pad:clamp(20px,5vw,64px);
