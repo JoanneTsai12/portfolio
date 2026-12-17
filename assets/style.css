@@ -869,3 +869,4 @@ body.ready .hero .copy>*:nth-child(5){transition-delay:.4s}
 .vt.vid:hover img{transform:none}
 .vbn>.vgrid.c3{margin-bottom:clamp(14px,1.6vw,24px)}
 .vt .cp b,.vgrid .vt .cp b{font-family:var(--sans);font-weight:500;letter-spacing:0;font-size:14px}
+.vt .cp{padding-top:6px}
