@@ -868,3 +868,4 @@ body.ready .hero .copy>*:nth-child(5){transition-delay:.4s}
 .vt.vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#1b3a4b}
 .vt.vid:hover img{transform:none}
 .vbn>.vgrid.c3{margin-bottom:clamp(14px,1.6vw,24px)}
+.vt .cp b{font-family:var(--sans);font-weight:500;letter-spacing:0}
