@@ -818,8 +818,8 @@ body.ready .hero .copy>*:nth-child(5){transition-delay:.4s}
 #homeWorks .card:nth-child(-n+2){grid-column:span 3}
 #homeWorks .card:nth-child(n+3) h3{font-size:clamp(22px,2vw,28px)}
 #homeWorks .card:nth-child(n+3) .body{padding:clamp(20px,2vw,28px)}
-@media (max-width:1100px){#homeWorks .card,#homeWorks .card:nth-child(-n+2){grid-column:span 3}#homeWorks .card:nth-child(5){grid-column:1/-1}}
-@media (max-width:600px){#homeWorks{grid-template-columns:1fr}#homeWorks .card,#homeWorks .card:nth-child(-n+2),#homeWorks .card:nth-child(5){grid-column:auto}}
+@media (max-width:1100px){#homeWorks .card,#homeWorks .card:nth-child(-n+2){grid-column:span 3}#homeWorks .card:first-child{grid-column:1/-1}}
+@media (max-width:600px){#homeWorks{grid-template-columns:1fr}#homeWorks .card,#homeWorks .card:nth-child(-n+2),#homeWorks .card:first-child{grid-column:auto}}
 @media (max-width:600px){.phead h1{word-break:normal;overflow-wrap:anywhere}}
 /* scrollable long screenshots */
 .scrollfig{max-height:min(78vh,760px);overflow-y:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface);overscroll-behavior:contain;scrollbar-width:thin}
