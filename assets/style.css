@@ -870,3 +870,6 @@ body.ready .hero .copy>*:nth-child(5){transition-delay:.4s}
 .vbn>.vgrid.c3{margin-bottom:clamp(14px,1.6vw,24px)}
 .vt .cp b,.vgrid .vt .cp b{font-family:var(--sans);font-weight:500;letter-spacing:0;font-size:14px}
 .vt .cp{padding-top:6px}
+/* before / after: desktop + mobile */
+.ba{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:clamp(12px,2vw,24px);align-items:start}
+@media(max-width:600px){.ba{grid-template-columns:minmax(0,1fr)}}
